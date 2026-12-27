@@ -1,1 +1,1 @@
-{"name": "Engine Lab 0.7", "short_name": "Engine Lab", "start_url": "./index.html", "display": "standalone", "background_color": "#0a1423", "theme_color": "#111c2e", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml"}]}
+{"name": "Engine Lab 0.8", "short_name": "Engine Lab", "start_url": "./index.html", "display": "standalone", "background_color": "#0a1423", "theme_color": "#111c2e", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml"}]}
